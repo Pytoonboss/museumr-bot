@@ -1,6 +1,6 @@
 # Два взгляда · Гид по The Met
 
-[Открыть @Museumr_bot](https://t.me/Museumr_bot) · [Скачать ZIP](https://github.com/Pytoonboss/museumr-bot/archive/refs/heads/main.zip) · [Каталог экспонатов](catalog.json)
+**[Открыть сайт](https://pytoonboss.github.io/museumr-bot/)** · [Открыть @Museumr_bot](https://t.me/Museumr_bot) · [Скачать ZIP](https://github.com/Pytoonboss/museumr-bot/archive/refs/heads/main.zip) · [Каталог экспонатов](catalog.json)
 
 ![Два взгляда — 10 тем, 20 экспонатов](cover.jpg)
 
