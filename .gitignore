@@ -1,0 +1,16 @@
+.env*
+*.log
+*.session
+*.key
+*token*.txt
+status.txt
+browser.txt
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.pdf
+*.docx

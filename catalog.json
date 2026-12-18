@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Древний Египет",
+    "desc": "Как скульптор показывает власть? Сравните львиное тело сфинкса с прямой фигурой фараона. Найдите в обеих статуях линии, которые подчёркивают неподвижность позы.",
+    "keys": "фараон сфинкс египет хатшепсут",
+    "photos": [
+      {
+        "id": "544442",
+        "title": "Сфинкс Хатшепсут",
+        "date": "ca. 1473–1458 BCE",
+        "url": "https://www.metmuseum.org/art/collection/search/544442",
+        "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-24216-003.jpg"
+      },
+      {
+        "id": "544478",
+        "title": "Аменхотеп III",
+        "date": "ca. 1386–1347 BCE",
+        "url": "https://www.metmuseum.org/art/collection/search/544478",
+        "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-17706-001.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Античная бронза",
+    "desc": "Атлет готовится к броску, а ребёнок спит. Проследите, как по-разному распределён вес тела. Обратите внимание на опору каждой фигуры.",
+    "keys": "греция античность скульптура эрос",
+    "photos": [
+      {
+        "id": "247967",
+        "title": "Дискобол",
+        "date": "ca. 480–460 BCE",
+        "url": "https://www.metmuseum.org/art/collection/search/247967",
+        "image": "https://images.metmuseum.org/CRDImages/gr/web-large/CT16055_001.jpg"
+      },
+      {
+        "id": "254502",
+        "title": "Спящий Эрот",
+        "date": "3rd–2nd century BCE",
+        "url": "https://www.metmuseum.org/art/collection/search/254502",
+        "image": "https://images.metmuseum.org/CRDImages/gr/web-large/DP123903.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Королевские доспехи",
+    "desc": "При дворе доспех служил знаком статуса. Рассмотрите украшения нагрудников, затем найдите подвижные пластины у плеч и локтей.",
+    "keys": "рыцарь оружие броня латы",
+    "photos": [
+      {
+        "id": "24671",
+        "title": "Доспех Генриха II",
+        "date": "ca. 1555",
+        "url": "https://www.metmuseum.org/art/collection/search/24671",
+        "image": "https://images.metmuseum.org/CRDImages/aa/web-large/DP256970.jpg"
+      },
+      {
+        "id": "23944",
+        "title": "Доспех императора Фердинанда I",
+        "date": "dated 1549",
+        "url": "https://www.metmuseum.org/art/collection/search/23944",
+        "image": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-12881-007.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Рембрандт",
+    "desc": "На одном полотне художник изображает себя, на другом — античного мыслителя. Проследите путь света от лица к рукам и предметам.",
+    "keys": "голландия портрет гомер аристотель",
+    "photos": [
+      {
+        "id": "437397",
+        "title": "Автопортрет",
+        "date": "1660",
+        "url": "https://www.metmuseum.org/art/collection/search/437397",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-16323-001.jpg"
+      },
+      {
+        "id": "437394",
+        "title": "Аристотель с бюстом Гомера",
+        "date": "1653",
+        "url": "https://www.metmuseum.org/art/collection/search/437394",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-30758-001.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ян Вермеер",
+    "desc": "В двух комнатах свет падает слева. Найдите карту на стене каждой комнаты и сравните, куда смотрят героини и что они делают руками.",
+    "keys": "вермер голландия музыка лютня",
+    "photos": [
+      {
+        "id": "437881",
+        "title": "Девушка с кувшином воды",
+        "date": "ca. 1662",
+        "url": "https://www.metmuseum.org/art/collection/search/437881",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP353257.jpg"
+      },
+      {
+        "id": "437880",
+        "title": "Девушка с лютней",
+        "date": "ca. 1662–63",
+        "url": "https://www.metmuseum.org/art/collection/search/437880",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP354965.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Жак Луи Давид",
+    "desc": "Философ прощается с учениками, а супруги позируют у стола с приборами. Сравните жесты рук и роль красного цвета в двух сценах.",
+    "keys": "классицизм сократ химия франция",
+    "photos": [
+      {
+        "id": "436105",
+        "title": "Смерть Сократа",
+        "date": "1787",
+        "url": "https://www.metmuseum.org/art/collection/search/436105",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-13139-001.jpg"
+      },
+      {
+        "id": "436106",
+        "title": "Антуан Лавуазье и Мария Анна Лавуазье",
+        "date": "1788",
+        "url": "https://www.metmuseum.org/art/collection/search/436106",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19709-001.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Уильям Тёрнер",
+    "desc": "От спокойной Венеции к бурному морю. Найдите границу воды и неба в каждом пейзаже. Где художник даёт глазу больше чётких ориентиров?",
+    "keys": "тернер море пейзаж корабли венеция",
+    "photos": [
+      {
+        "id": "437853",
+        "title": "Венеция с портика церкви Мадонна делла Салюте",
+        "date": "ca. 1835",
+        "url": "https://www.metmuseum.org/art/collection/search/437853",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169568.jpg"
+      },
+      {
+        "id": "437854",
+        "title": "Китобои",
+        "date": "ca. 1845",
+        "url": "https://www.metmuseum.org/art/collection/search/437854",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-13360-001.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Эдуард Мане",
+    "desc": "Сравните портрет на нейтральном фоне с семейной сценой в саду. Посмотрите, как меняется белая ткань в помещении и на солнце.",
+    "keys": "франция сад портрет париж",
+    "photos": [
+      {
+        "id": "436964",
+        "title": "Молодая женщина в 1866 году",
+        "date": "1866",
+        "url": "https://www.metmuseum.org/art/collection/search/436964",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP273977.jpg"
+      },
+      {
+        "id": "436965",
+        "title": "Семья Моне в саду в Аржантёе",
+        "date": "1874",
+        "url": "https://www.metmuseum.org/art/collection/search/436965",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25465-001.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Поль Сезанн",
+    "desc": "Посмотрите на край стола и на ободки сосудов. Попробуйте определить высоту, с которой вы видите каждый предмет. Совпадают ли точки зрения?",
+    "keys": "натюрморт яблоки цветы",
+    "photos": [
+      {
+        "id": "435882",
+        "title": "Яблоки и горшок с примулами",
+        "date": "ca. 1890",
+        "url": "https://www.metmuseum.org/art/collection/search/435882",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT47.jpg"
+      },
+      {
+        "id": "435884",
+        "title": "Кувшин, чашка и яблоки",
+        "date": "ca. 1877",
+        "url": "https://www.metmuseum.org/art/collection/search/435884",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130322.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Винсент ван Гог",
+    "desc": "На первом полотне кипарисы стоят у края поля, на втором занимают почти весь холст. Сравните направление мазков в кронах, облаках и траве.",
+    "keys": "вангог пейзаж кипарисы природа",
+    "photos": [
+      {
+        "id": "436535",
+        "title": "Пшеничное поле с кипарисами",
+        "date": "1889",
+        "url": "https://www.metmuseum.org/art/collection/search/436535",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg"
+      },
+      {
+        "id": "437980",
+        "title": "Кипарисы",
+        "date": "1889",
+        "url": "https://www.metmuseum.org/art/collection/search/437980",
+        "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130999.jpg"
+      }
+    ]
+  }
+]
