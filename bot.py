@@ -108,52 +108,28 @@ def handle(u):
 
 def run():
     global BASE
-    import tkinter as tk
-    from tkinter import simpledialog,messagebox
-    window = tk.Tk()
-    window.withdraw()
-    class TokenDialog(simpledialog.Dialog):
-        def body(self,box):
-            tk.Label(box,text='Токен @Museumr_bot из @BotFather',pady=12).pack()
-            self.field=tk.Entry(box,show='*',width=55)
-            self.field.pack(padx=14)
-            def paste(event=None):
-                try:
-                    value=self.clipboard_get().strip()
-                except tk.TclError:
-                    messagebox.showinfo(NAME,'Скопируйте токен из Telegram.',parent=self)
-                    return 'break'
-                self.field.delete(0,'end')
-                self.field.insert(0,value)
-                return 'break'
-            tk.Button(box,text='Вставить из буфера',command=paste).pack(pady=12)
-            self.field.bind('<Button-3>',paste)
-            self.field.bind('<Control-KeyPress>',lambda e:paste() if e.keycode==86 else None)
-            return self.field
-        def apply(self):
-            self.result=self.field.get()
-    token = TokenDialog(window,'Два взгляда · Вход').result
-    if not token: return
-    if not re.fullmatch(r'[0-9]+:[\w-]+',token.strip()):
-        messagebox.showerror(NAME,'Проверьте формат токена.')
+    import getpass, sys
+    if not sys.stdin.isatty():
+        print('Запустите bot.py в терминале.')
         return
-    BASE = 'https://api.telegram.org/bot'+token.strip()+'/'
+    token = getpass.getpass('Токен @Museumr_bot (ввод скрыт): ').strip()
+    if not token: return
+    if not re.fullmatch(r'[0-9]+:[\w-]+',token):
+        print('Проверьте формат токена.')
+        return
+    BASE = 'https://api.telegram.org/bot'+token+'/'
     try:
         user = api('getMe')['username']
         if user.lower()!='museumr_bot':
-            messagebox.showerror(NAME,'Нужен токен @Museumr_bot')
+            print('Нужен токен @Museumr_bot')
             return
         if api('getWebhookInfo')['url']:
-            messagebox.showerror(NAME,'У бота уже подключён webhook. Настройки сохранены.')
+            print('У бота уже подключён webhook. Настройки сохранены.')
             return
     except Exception as e:
-        reason = type(e).__name__
-        if isinstance(e,urllib.error.HTTPError):
-            try: reason=json.loads(e.read()).get('description','').replace(token.strip(),'***')
-            except ValueError: pass
-        messagebox.showerror(NAME,'Telegram '+str(getattr(e,'code',''))+' '+reason)
+        print('Ошибка подключения к Telegram:', getattr(e, 'code', type(e).__name__))
         return
-    if messagebox.askyesno(NAME,'Применить оформление @Museumr_bot? Обновятся имя, описание, команды и аватар. Имя пользователя останется прежним.'):
+    if '--profile' in sys.argv:
         for method,args in [
             ('setMyName',dict(name=NAME)),
             ('setMyDescription',dict(description=INFO+'\n\nНажмите «Запустить», чтобы выбрать первую пару.')),
@@ -162,8 +138,7 @@ def run():
             ('setMyProfilePhoto',dict(file='avatar.jpg',photo=dict(type='static',photo='attach://avatar')))]:
             try: api(method,**args)
             except Exception as e: print('Не обновлено',method,getattr(e,'code',''))
-    print('Работает @'+user+'  •  Для остановки закройте окно.',flush=True)
-    (ROOT/'status.txt').write_text('Подключён @'+user+' '+time.ctime(), encoding='utf8')
+    print('Работает @'+user+'  •  Остановка: Ctrl+C.',flush=True)
     offset = 0
     while True:
         try:
@@ -179,4 +154,7 @@ def run():
             time.sleep(5)
 
 if __name__=='__main__':
-    run()
+    try:
+        run()
+    except (KeyboardInterrupt, EOFError):
+        print("\nБот остановлен.")
